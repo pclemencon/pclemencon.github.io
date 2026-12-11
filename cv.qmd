@@ -138,4 +138,5 @@ See [Here](outreach.qmd).
 [The neural bases underlying how insects evade predators.]{style="color: #A0A0A0; font-size: 0.8em; display: block; margin-top: 2px;"}
 :::
 
+---
 This portfolio deliberately steps away from the traditional chronological CV format. If you want the full pictures, including dates, figures and credentials, feel free to get in touch to request my full CV.  
