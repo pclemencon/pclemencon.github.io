@@ -1,0 +1,13 @@
+---
+title: "Bogong moth sensory ecology"
+description: "The sensory ecology of the nocturnal long-distance migratory bogong moth"
+image: ../../../images/galerie/eyecatcher/bogong.png
+ordre: 3
+statut: ancien
+---
+
+The Bogong moth (*Agrotis infusa*), an iconic Australian species, is a remarkable long-distance migrant: each spring, billions of individuals, guided by the Earth’s magnetic field and visual landmarks, migrate from their breeding grounds to the mountains, where they survive the hot summer in a dormant state called aestivation. The biological mechanisms underlying the Bogong moth’s migration and magnetic sense are not well understood. 
+
+I characterized the optical properties of the Bogong moth ocelli; this work was published in [J. Comp. A](https://doi.org/10.1007/s00359-025-01786-x). Then, I performed a *de novo* transcriptome assembly of this species and compared gene expression profiles of both aestivating and migratory moths in three different tissues: the brain, the eyes and the antennae. The analyses mostly focused on cryptochromes, which are key regulators of the circadian clock, possibly involved in various aspects of migration, and proposed to be the moth’s magnetoreceptors. 
+
+This work was done during my master's thesis in Lund Unviersity (Sweden), where I was supervised by Prof. Eric Warrant.

@@ -1,0 +1,41 @@
+---
+title: "Scientific Projets"
+description: ""
+
+listing:
+  - id: liste-actuels
+    contents: "projets/*/index.qmd"
+    include:
+      statut: actuel
+    type: grid
+    grid-columns: 2
+    image-height: 220px
+    fields: [image, title, description]
+    sort: "ordre"
+    categories: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 50
+  - id: liste-anciens
+    contents: "projets/*/index.qmd"
+    include:
+      statut: ancien
+    type: grid
+    grid-columns: 2
+    image-height: 220px
+    fields: [image, title, description]
+    sort: "ordre"
+    categories: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 50
+---
+
+## Current projects
+
+::: {#liste-actuels}
+:::
+
+## Past projects
+::: {#liste-anciens}
+:::

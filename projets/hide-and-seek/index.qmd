@@ -1,0 +1,21 @@
+---
+title: "What is the best hiding strategy?"
+description: "Applying game theory to better understand predator-prey interactions"
+image: ../../../images/galerie/eyecatcher/hide_seek_eyecatcher.png
+ordre: 1
+statut: ancien
+---
+
+## The project
+*A hunting Pompilid wasp comes upon the scene, finds the prey to its liking, and pokes its head into the entrance of the burrow. The spider immediately retreats to the far end. The hunter circles around the burrow and reappears at the other entrance. The spider retreats once more, making its way back to the first opening. The wasp follows, but always from the outside. No sooner has it reached the entrance than the spider scurries towards the opposite opening. And such a game goes on for a good fifteen minutes, the two moving back and forth from one end of the tube to the other, the spider inside, the wasp outside. The prey must have been particularly tempting, as the wasp persisted in its attempts for a long time, only to be outsmarted each time. Eventually, the wasp had to give up defeated by this endless game of shuttle.* - Adapted from Jean-Henri Fabre, Souvenirs Entomologiques.
+
+This century-old description of the interactions between a pompilid wasp and its prey reminds us that many predator–prey interactions consist of a repeated succession of hide-and-seek and pursuit–evasion sequences. Therefore, a comprehensive understanding of these interactions requires a model that incorporates both sequences. This description also once again highlights the relevance of game theory models with a deadline. Both protagonists influence each other's behaviour, and the prey can win the interaction by surviving long enough for the predator to give up.
+
+Predator-prey interactions can occur in structurally complex environments, for instance the leaf litter for wood crickets and wolf spiders. As part of my PhD project, I used game theory to investigate the best strategies for winning a hide-and-seek game and understand how the number and quality of hiding spots would influence the prey's and predator's decisions. This work was done in collaboration with Prof. Steve Alpern and Prof. Shmuel Gal. THis work was published in Journal of the Royal Society Interface (Clémençon et al. 2023, see [here](https://doi.org/10.1016/j.cub.2025.10.012)). \
+
+During my PhD, I also investigated the [neural bases of predator perception](projets/looming-perception-cricket/index.qmd) in crickets.
+\
+
+## Associated publications
+- **Clémençon P.**, Alpern S., Gal S. and Casas J. Counterintuitive prey strategies against predators with finite budgets: protection heterogeneity among sites matters more than their number. *Journal of The Royal Society Interface* (2023). 
+\ [DOI](https://doi.org/10.1098/rsif.2023.0216){.pub-btn}

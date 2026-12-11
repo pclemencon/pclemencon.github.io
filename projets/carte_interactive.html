@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e958bc5e174d434db95613ee5de7b784 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:30px;right:10px;z-index:9999;background:rgba(255,255,255,.9);padding:6px 9px;border-radius:4px;font:12px Arial;max-height:40vh;overflow-y:auto;"><b>Milieux</b><div><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#c0392b;margin-right:5px;"></span>Montagne</div><div><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#2e86c1;margin-right:5px;"></span>Pelouse</div><div><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#27ae60;margin-right:5px;"></span>Piemont</div><div><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#f39c12;margin-right:5px;"></span>Plaine</div><hr style='margin:4px 0'><b>Espèces</b><div style="color:#c00000;font-weight:bold;">Menacées (RE, CR, EN, VU)</div><div>Autres</div></div>
+    
+<style>
+  /* masque l'échelle en miles et garde l'échelle métrique */
+  .leaflet-control-scale-line:nth-child(2) { display: none; }
+</style>
+<div style="position: fixed; bottom: 40px; left: 10px; z-index: 9999;
+            width: 36px; padding: 4px 0; text-align: center;
+            background: rgba(255,255,255,0.85); border-radius: 4px;
+            pointer-events: none;">
+  <div style="font: bold 14px Arial; color: black;">N</div>
+  <svg width="24" height="36" viewBox="0 0 24 36">
+    <polygon points="12,0 24,36 12,27 0,36" fill="black"/>
+  </svg>
+</div>
+    
+            <div class="folium-map" id="map_e958bc5e174d434db95613ee5de7b784" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e958bc5e174d434db95613ee5de7b784 = L.map(
+                "map_e958bc5e174d434db95613ee5de7b784",
+                {
+                    center: [45.1194334529595, 5.824658628660436],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_e958bc5e174d434db95613ee5de7b784);
+
+            
+
+        
+    
+            var tile_layer_aac248d0d2c0ec28f66fb0e5c5e855f2 = L.tileLayer(
+                "https://data.geopf.fr/wmts?SERVICE=WMTS\u0026REQUEST=GetTile\u0026VERSION=1.0.0\u0026STYLE=normal\u0026TILEMATRIXSET=PM\u0026TILEMATRIX={z}\u0026TILEROW={y}\u0026TILECOL={x}\u0026LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2\u0026FORMAT=image/png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u00a9 IGN",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_aac248d0d2c0ec28f66fb0e5c5e855f2.addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+            var circle_marker_c83d3a5421f6f655df50c1edfae4a32b = L.circleMarker(
+                [45.113589999999995, 5.874249999999999],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.898979485566356, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_c3a71f4d9fcf3f7084d45ff10dcc109d = L.popup({
+  "maxWidth": 279,
+});
+
+        
+            
+                var html_882571d462b01d72e9401f0ef23f290e = $(`<div id="html_882571d462b01d72e9401f0ef23f290e" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Bachat bouloud</b> (Montagne) : 6 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(6,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">B. hypnorum</div><div style="color:#000000;">B. lucorum</div><div style="color:#000000;">B. pratorum</div><div style="color:#000000;">B. soroeensis</div><div style="color:#000000;">B. sylvestris</div><div style="color:#000000;">B. terrestris</div></div></div>`)[0];
+                popup_c3a71f4d9fcf3f7084d45ff10dcc109d.setContent(html_882571d462b01d72e9401f0ef23f290e);
+            
+        
+
+        circle_marker_c83d3a5421f6f655df50c1edfae4a32b.bindPopup(popup_c3a71f4d9fcf3f7084d45ff10dcc109d)
+        ;
+
+        
+    
+    
+            var circle_marker_e06c4cf5bf39183f1baa3f287e795aaf = L.circleMarker(
+                [45.102519, 5.864482],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.82842712474619, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_19094a409bc2f722207f4b8e052b89e0 = L.popup({
+  "maxWidth": 279,
+});
+
+        
+            
+                var html_a3b415559f84cdadc93dc5dbb19cf4c6 = $(`<div id="html_a3b415559f84cdadc93dc5dbb19cf4c6" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Baraque Boulac</b> (Montagne) : 2 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. bicolor</div><div style="color:#000000;">L. albipes</div></div></div>`)[0];
+                popup_19094a409bc2f722207f4b8e052b89e0.setContent(html_a3b415559f84cdadc93dc5dbb19cf4c6);
+            
+        
+
+        circle_marker_e06c4cf5bf39183f1baa3f287e795aaf.bindPopup(popup_19094a409bc2f722207f4b8e052b89e0)
+        ;
+
+        
+    
+    
+            var circle_marker_2b1990d4508fc3330491766a5e1a555d = L.circleMarker(
+                [45.11321300000001, 5.8236],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.898979485566356, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_96bc3dbe85235f0f1210d2cdb389ae84 = L.popup({
+  "maxWidth": 223,
+});
+
+        
+            
+                var html_390996bb31bd76ec7bb2ae10c1275bc2 = $(`<div id="html_390996bb31bd76ec7bb2ae10c1275bc2" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Belmont</b> (Piemont) : 6 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(6,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. bucephala</div><div style="color:#000000;">A. combinata</div><div style="color:#000000;">A. hattorfiana</div><div style="color:#000000;">A. lathyri</div><div style="color:#000000;">C. florisomne</div><div style="color:#000000;">L. lativentre</div></div></div>`)[0];
+                popup_96bc3dbe85235f0f1210d2cdb389ae84.setContent(html_390996bb31bd76ec7bb2ae10c1275bc2);
+            
+        
+
+        circle_marker_2b1990d4508fc3330491766a5e1a555d.bindPopup(popup_96bc3dbe85235f0f1210d2cdb389ae84)
+        ;
+
+        
+    
+    
+            var circle_marker_a3e3776ec710f6803de3f21e12a7674e = L.circleMarker(
+                [45.12522442857142, 5.809206285714286],
+                {"bubblingMouseEvents": true, "color": "#2e86c1", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e86c1", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.198039027185569, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_4b10e4d3cbeb243d5e8435c7940ca5d7 = L.popup({
+  "maxWidth": 356,
+});
+
+        
+            
+                var html_22b56c7814c589e65d67bf61aba5d7df = $(`<div id="html_22b56c7814c589e65d67bf61aba5d7df" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Ch. Bessins</b> (Pelouse) : 26 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(15,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. afzeliella</div><div style="color:#000000;">A. dorsata</div><div style="color:#000000;">A. nitida</div><div style="color:#000000;">A. plumipes</div><div style="color:#c00000;font-weight:bold;">A. rhenana (EN)</div><div style="color:#c00000;font-weight:bold;">A. thoracica (VU)</div><div style="color:#000000;">B. lapidarius</div><div style="color:#000000;">C. cyanea</div><div style="color:#000000;">E. nigrescens</div><div style="color:#000000;">H. crenulata</div><div style="color:#000000;">H. gibbus</div><div style="color:#000000;">H. langobardicus</div><div style="color:#c00000;font-weight:bold;">H. quadricinctus (VU)</div><div style="color:#000000;">H. rubicundus</div><div style="color:#000000;">H. scabiosae</div><div style="color:#000000;">H. simplex</div><div style="color:#000000;">L. calceatum</div><div style="color:#000000;">L. fulvicorne</div><div style="color:#000000;">L. interruptum</div><div style="color:#000000;">L. marginatum</div><div style="color:#000000;">L. pauxillum</div><div style="color:#000000;">L. politum</div><div style="color:#000000;">L. subhirtum</div><div style="color:#000000;">M. leporina</div><div style="color:#000000;">S. monilicornis</div><div style="color:#000000;">S. subaurata</div></div></div>`)[0];
+                popup_4b10e4d3cbeb243d5e8435c7940ca5d7.setContent(html_22b56c7814c589e65d67bf61aba5d7df);
+            
+        
+
+        circle_marker_a3e3776ec710f6803de3f21e12a7674e.bindPopup(popup_4b10e4d3cbeb243d5e8435c7940ca5d7)
+        ;
+
+        
+    
+    
+            var circle_marker_196eafea6f55b9f51df032c64a4a6603 = L.circleMarker(
+                [45.11826464285714, 5.807428571428573],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.928203230275509, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_7ab33a8e054da18e64fa9e11d1c45847 = L.popup({
+  "maxWidth": 265,
+});
+
+        
+            
+                var html_466790046af23cca60437d63ae5889fc = $(`<div id="html_466790046af23cca60437d63ae5889fc" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Ch. Fromental</b> (Plaine) : 12 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(12,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. plumipes</div><div style="color:#000000;">B. hortorum</div><div style="color:#000000;">B. pratorum</div><div style="color:#000000;">B. ruderatus</div><div style="color:#000000;">B. terrestris</div><div style="color:#000000;">H. truncorum</div><div style="color:#000000;">L. leucozonium</div><div style="color:#000000;">L. villosulum</div><div style="color:#000000;">S. breviuscula</div><div style="color:#000000;">S. subaurata</div><div style="color:#c00000;font-weight:bold;">T. alticincta (CR)</div><div style="color:#c00000;font-weight:bold;">T. salicariae (VU)</div></div></div>`)[0];
+                popup_7ab33a8e054da18e64fa9e11d1c45847.setContent(html_466790046af23cca60437d63ae5889fc);
+            
+        
+
+        circle_marker_196eafea6f55b9f51df032c64a4a6603.bindPopup(popup_7ab33a8e054da18e64fa9e11d1c45847)
+        ;
+
+        
+    
+    
+            var circle_marker_7c8cefcfb78946fadcc832a850d3d7b8 = L.circleMarker(
+                [45.10422, 5.84525],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_8b6da05644b751d7b1ebdd1372714986 = L.popup({
+  "maxWidth": 265,
+});
+
+        
+            
+                var html_3a167c1106df4aee41efcd71931fe414 = $(`<div id="html_3a167c1106df4aee41efcd71931fe414" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Ch. d&#x27;Aplomb</b> (Montagne) : 1 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(1,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">B. lucorum</div></div></div>`)[0];
+                popup_8b6da05644b751d7b1ebdd1372714986.setContent(html_3a167c1106df4aee41efcd71931fe414);
+            
+        
+
+        circle_marker_7c8cefcfb78946fadcc832a850d3d7b8.bindPopup(popup_8b6da05644b751d7b1ebdd1372714986)
+        ;
+
+        
+    
+    
+            var circle_marker_65ab577c844691ee2033ea9ed5e2cce5 = L.circleMarker(
+                [45.127801, 5.825529],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.21110255092798, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_efeb538824ef759c2ae99ef3656f8fbd = L.popup({
+  "maxWidth": 279,
+});
+
+        
+            
+                var html_c558c1d47628cfb734ccfbb4e5b0040a = $(`<div id="html_c558c1d47628cfb734ccfbb4e5b0040a" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Ch. des Durands</b> (Plaine) : 13 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(13,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. fulvago</div><div style="color:#000000;">A. minutula</div><div style="color:#000000;">A. nitida</div><div style="color:#c00000;font-weight:bold;">A. propinqua (VU)</div><div style="color:#000000;">A. trimmerana</div><div style="color:#000000;">C. florisomne</div><div style="color:#000000;">C. hederae</div><div style="color:#c00000;font-weight:bold;">H. duckei (VU)</div><div style="color:#c00000;font-weight:bold;">H. variegatus (VU)</div><div style="color:#000000;">L. calceatum</div><div style="color:#000000;">L. lativentre</div><div style="color:#000000;">N. zonata</div><div style="color:#000000;">S. ephippius</div></div></div>`)[0];
+                popup_efeb538824ef759c2ae99ef3656f8fbd.setContent(html_c558c1d47628cfb734ccfbb4e5b0040a);
+            
+        
+
+        circle_marker_65ab577c844691ee2033ea9ed5e2cce5.bindPopup(popup_efeb538824ef759c2ae99ef3656f8fbd)
+        ;
+
+        
+    
+    
+            var circle_marker_1aeb7b599c1245d24596037088f1d042 = L.circleMarker(
+                [45.117760675675676, 5.814192702702702],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.0, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_35f4e0fc2d66efad82bafe4a0fd6e932 = L.popup({
+  "maxWidth": 316,
+});
+
+        
+            
+                var html_bb6a8ff20a208f15021cb305fac0e8dd = $(`<div id="html_bb6a8ff20a208f15021cb305fac0e8dd" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Cimetière</b> (Plaine) : 25 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(15,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#c00000;font-weight:bold;">A. albigena (VU)</div><div style="color:#000000;">A. lagopus</div><div style="color:#000000;">A. oblongatum</div><div style="color:#000000;">B. pascuorum</div><div style="color:#000000;">B. sylvarum</div><div style="color:#000000;">E. nigrescens</div><div style="color:#000000;">H. adunca</div><div style="color:#000000;">H. compressus</div><div style="color:#000000;">H. crenulata</div><div style="color:#000000;">H. maculatus</div><div style="color:#000000;">H. punctatus</div><div style="color:#000000;">H. rubicundus</div><div style="color:#000000;">H. scabiosae</div><div style="color:#000000;">L. discus</div><div style="color:#000000;">L. leucozonium</div><div style="color:#000000;">L. marginatum</div><div style="color:#000000;">L. morio</div><div style="color:#000000;">L. pauxillum</div><div style="color:#000000;">L. politum</div><div style="color:#000000;">L. tricinctum</div><div style="color:#000000;">M. ericetorum</div><div style="color:#c00000;font-weight:bold;">M. maritima (VU)</div><div style="color:#c00000;font-weight:bold;">P. dentipes (VU)</div><div style="color:#000000;">S. punctulatissima</div><div style="color:#000000;">S. subaurata</div></div></div>`)[0];
+                popup_35f4e0fc2d66efad82bafe4a0fd6e932.setContent(html_bb6a8ff20a208f15021cb305fac0e8dd);
+            
+        
+
+        circle_marker_1aeb7b599c1245d24596037088f1d042.bindPopup(popup_35f4e0fc2d66efad82bafe4a0fd6e932)
+        ;
+
+        
+    
+    
+            var circle_marker_4bb99d54d59d93466e5b877bc830485b = L.circleMarker(
+                [45.119991, 5.874322],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_e6eff6c82d368efce15dedabf2d901ca = L.popup({
+  "maxWidth": 293,
+});
+
+        
+            
+                var html_e596863fa54c1673b4a5cdb7edd01686 = $(`<div id="html_e596863fa54c1673b4a5cdb7edd01686" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Contrebas Recoin</b> (Montagne) : 1 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(1,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">L. albipes</div></div></div>`)[0];
+                popup_e6eff6c82d368efce15dedabf2d901ca.setContent(html_e596863fa54c1673b4a5cdb7edd01686);
+            
+        
+
+        circle_marker_4bb99d54d59d93466e5b877bc830485b.bindPopup(popup_e6eff6c82d368efce15dedabf2d901ca)
+        ;
+
+        
+    
+    
+            var circle_marker_1fcf7bfea7ab21cb347371a4ed45377e = L.circleMarker(
+                [45.12081657142857, 5.804288285714285],
+                {"bubblingMouseEvents": true, "color": "#2e86c1", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e86c1", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.745966692414834, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_7e5112622087a120fc09d127629ea02a = L.popup({
+  "maxWidth": 258,
+});
+
+        
+            
+                var html_e7fed5811ffd2c6c9dc01f7eee7a7d58 = $(`<div id="html_e7fed5811ffd2c6c9dc01f7eee7a7d58" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Déchetterie</b> (Pelouse) : 15 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(15,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. dorsata</div><div style="color:#000000;">A. florentinum</div><div style="color:#000000;">A. humilis</div><div style="color:#000000;">A. mellifera</div><div style="color:#000000;">C. abeillei</div><div style="color:#000000;">C. hederae</div><div style="color:#000000;">C. similis</div><div style="color:#000000;">E. nigrescens</div><div style="color:#000000;">H. langobardicus</div><div style="color:#000000;">L. interruptum</div><div style="color:#000000;">L. malachurum</div><div style="color:#000000;">L. nigripes</div><div style="color:#000000;">M. argentata</div><div style="color:#000000;">M. centuncularis</div><div style="color:#c00000;font-weight:bold;">T. salicariae (VU)</div></div></div>`)[0];
+                popup_7e5112622087a120fc09d127629ea02a.setContent(html_e7fed5811ffd2c6c9dc01f7eee7a7d58);
+            
+        
+
+        circle_marker_1fcf7bfea7ab21cb347371a4ed45377e.bindPopup(popup_7e5112622087a120fc09d127629ea02a)
+        ;
+
+        
+    
+    
+            var circle_marker_d0d179f51d729626472bfcbbf7fc390d = L.circleMarker(
+                [45.11531000000001, 5.839960000000001],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.32455532033676, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_1771a438a59067fa7829fe406055e7f7 = L.popup({
+  "maxWidth": 237,
+});
+
+        
+            
+                var html_bfd6fa18a253e4a1de4ce26727551809 = $(`<div id="html_bfd6fa18a253e4a1de4ce26727551809" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Fujearet</b> (Piemont) : 10 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(10,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">B. barbutellus</div><div style="color:#000000;">B. hortorum</div><div style="color:#000000;">B. humilis</div><div style="color:#000000;">B. lucorum</div><div style="color:#000000;">B. pascuorum</div><div style="color:#000000;">B. ruderarius</div><div style="color:#000000;">B. sichelii</div><div style="color:#000000;">B. soroeensis</div><div style="color:#000000;">C. florisomne</div><div style="color:#000000;">E. nigrescens</div></div></div>`)[0];
+                popup_1771a438a59067fa7829fe406055e7f7.setContent(html_bfd6fa18a253e4a1de4ce26727551809);
+            
+        
+
+        circle_marker_d0d179f51d729626472bfcbbf7fc390d.bindPopup(popup_1771a438a59067fa7829fe406055e7f7)
+        ;
+
+        
+    
+    
+            var circle_marker_852d6cfc3417bcf776718cbe508b5112 = L.circleMarker(
+                [45.09913, 5.86947],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.47213595499958, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_d5e2236dd1ded90cf14658c9f6d539a1 = L.popup({
+  "maxWidth": 244,
+});
+
+        
+            
+                var html_b8103224796741adba435f2e893cde39 = $(`<div id="html_b8103224796741adba435f2e893cde39" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>L&#x27;Arselle</b> (Montagne) : 5 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(5,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. oblongatum</div><div style="color:#000000;">A. wilkella</div><div style="color:#000000;">C. florisomne</div><div style="color:#000000;">P. alpinus</div><div style="color:#000000;">T. byssina</div></div></div>`)[0];
+                popup_d5e2236dd1ded90cf14658c9f6d539a1.setContent(html_b8103224796741adba435f2e893cde39);
+            
+        
+
+        circle_marker_852d6cfc3417bcf776718cbe508b5112.bindPopup(popup_d5e2236dd1ded90cf14658c9f6d539a1)
+        ;
+
+        
+    
+    
+            var circle_marker_a1bf3e615169250895701e9bf396682e = L.circleMarker(
+                [45.12841074999999, 5.830776],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_890dc378ccb822d11b8fcdd7c2ef9de9 = L.popup({
+  "maxWidth": 251,
+});
+
+        
+            
+                var html_2c46a52339dd10255af131e8dfb69791 = $(`<div id="html_2c46a52339dd10255af131e8dfb69791" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>La Glacière</b> (Piemont) : 3 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(3,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. mellifera</div><div style="color:#000000;">A. plumipes</div><div style="color:#000000;">H. scabiosae</div></div></div>`)[0];
+                popup_890dc378ccb822d11b8fcdd7c2ef9de9.setContent(html_2c46a52339dd10255af131e8dfb69791);
+            
+        
+
+        circle_marker_a1bf3e615169250895701e9bf396682e.bindPopup(popup_890dc378ccb822d11b8fcdd7c2ef9de9)
+        ;
+
+        
+    
+    
+            var circle_marker_cffe7b22e2ccec345b29f99173a7ccd2 = L.circleMarker(
+                [45.1154, 5.81879],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.47213595499958, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_b62865d36798a7829d7a7aa150138536 = L.popup({
+  "maxWidth": 237,
+});
+
+        
+            
+                var html_7f7c006a9dcd9f65540cdd6bdc942ba2 = $(`<div id="html_7f7c006a9dcd9f65540cdd6bdc942ba2" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Le Replat</b> (Piemont) : 5 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(5,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. trimmerana</div><div style="color:#000000;">B. hortorum</div><div style="color:#000000;">B. pascuorum</div><div style="color:#000000;">B. terrestris</div><div style="color:#000000;">X. violacea</div></div></div>`)[0];
+                popup_b62865d36798a7829d7a7aa150138536.setContent(html_7f7c006a9dcd9f65540cdd6bdc942ba2);
+            
+        
+
+        circle_marker_cffe7b22e2ccec345b29f99173a7ccd2.bindPopup(popup_b62865d36798a7829d7a7aa150138536)
+        ;
+
+        
+    
+    
+            var circle_marker_96442183c9af10e22c42be6588894452 = L.circleMarker(
+                [45.1286, 5.82256],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_810dd35fa227fbf7cf200e8745452000 = L.popup({
+  "maxWidth": 251,
+});
+
+        
+            
+                var html_2a27e8f3dff2ede794a409d457279f60 = $(`<div id="html_2a27e8f3dff2ede794a409d457279f60" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Les Alberges</b> (Plaine) : 4 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(4,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">C. hederae</div><div style="color:#000000;">H. gibbus</div><div style="color:#000000;">L. morio</div><div style="color:#000000;">S. subaurata</div></div></div>`)[0];
+                popup_810dd35fa227fbf7cf200e8745452000.setContent(html_2a27e8f3dff2ede794a409d457279f60);
+            
+        
+
+        circle_marker_96442183c9af10e22c42be6588894452.bindPopup(popup_810dd35fa227fbf7cf200e8745452000)
+        ;
+
+        
+    
+    
+            var circle_marker_a661f722715d9cf4f628056c437f3039 = L.circleMarker(
+                [45.1136683, 5.8226126],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.898979485566356, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_0f7cf80a2715ce196a96bc6356e5f8b2 = L.popup({
+  "maxWidth": 251,
+});
+
+        
+            
+                var html_fb0f768411890e24e022a961db5a49f5 = $(`<div id="html_fb0f768411890e24e022a961db5a49f5" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Plan Rinjat</b> (Piemont) : 6 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(6,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">B. hortorum</div><div style="color:#000000;">B. lapidarius</div><div style="color:#000000;">B. pratorum</div><div style="color:#000000;">B. terrestris</div><div style="color:#000000;">C. cyanea</div><div style="color:#000000;">H. scabiosae</div></div></div>`)[0];
+                popup_0f7cf80a2715ce196a96bc6356e5f8b2.setContent(html_fb0f768411890e24e022a961db5a49f5);
+            
+        
+
+        circle_marker_a661f722715d9cf4f628056c437f3039.bindPopup(popup_0f7cf80a2715ce196a96bc6356e5f8b2)
+        ;
+
+        
+    
+    
+            var circle_marker_bbfb76d4c975ae40172ba94b9d8dfebd = L.circleMarker(
+                [45.11734, 5.860600000000001],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6332495807108, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_4b19c514cf23b7de88ecff883af5d382 = L.popup({
+  "maxWidth": 258,
+});
+
+        
+            
+                var html_aa8107c6a06a270135c837dddfad4513 = $(`<div id="html_aa8107c6a06a270135c837dddfad4513" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Pré Gaudet</b> (Montagne) : 11 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(11,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">B. bohemicus</div><div style="color:#000000;">B. humilis</div><div style="color:#000000;">B. lucorum</div><div style="color:#000000;">B. norvegicus</div><div style="color:#000000;">B. pratorum</div><div style="color:#000000;">B. terrestris</div><div style="color:#000000;">H. maculatus</div><div style="color:#c00000;font-weight:bold;">H. quadricinctus (VU)</div><div style="color:#000000;">H. rubicundus</div><div style="color:#000000;">H. scabiosae</div><div style="color:#c00000;font-weight:bold;">N. rufipes (VU)</div></div></div>`)[0];
+                popup_4b19c514cf23b7de88ecff883af5d382.setContent(html_aa8107c6a06a270135c837dddfad4513);
+            
+        
+
+        circle_marker_bbfb76d4c975ae40172ba94b9d8dfebd.bindPopup(popup_4b19c514cf23b7de88ecff883af5d382)
+        ;
+
+        
+    
+    
+            var circle_marker_fcac5247fb8beaf0ed6b0da0ff73364a = L.circleMarker(
+                [45.1017431, 5.844621405128205],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.489125293076057, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_7dcc6ede8881df5812f6daeb0006aed8 = L.popup({
+  "maxWidth": 524,
+});
+
+        
+            
+                var html_fcd12f51460e8fc1e2aab3b3bafacaa1 = $(`<div id="html_fcd12f51460e8fc1e2aab3b3bafacaa1" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Prémol</b> (Montagne) : 33 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(15,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. bicolor</div><div style="color:#c00000;font-weight:bold;">A. bimaculata (VU)</div><div style="color:#000000;">A. combinata</div><div style="color:#000000;">A. congruens</div><div style="color:#000000;">A. flavipes</div><div style="color:#000000;">A. fulvago</div><div style="color:#000000;">A. haemorrhoa</div><div style="color:#000000;">A. humilis</div><div style="color:#000000;">A. minutuloides</div><div style="color:#000000;">A. praecox</div><div style="color:#c00000;font-weight:bold;">A. propinqua (VU)</div><div style="color:#000000;">A. subopaca</div><div style="color:#000000;">B. barbutellus</div><div style="color:#000000;">B. hortorum</div><div style="color:#000000;">B. lapidarius</div><div style="color:#000000;">B. lucorum</div><div style="color:#000000;">B. pascuorum</div><div style="color:#000000;">B. ruderarius</div><div style="color:#000000;">B. soroeensis</div><div style="color:#000000;">B. sylvestris</div><div style="color:#000000;">B. terrestris</div><div style="color:#000000;">C. rapunculi</div><div style="color:#000000;">H. adunca</div><div style="color:#000000;">H. communis</div><div style="color:#c00000;font-weight:bold;">H. quadricinctus (VU)</div><div style="color:#000000;">H. scabiosae</div><div style="color:#000000;">H. sexcinctus</div><div style="color:#000000;">H. truncorum</div><div style="color:#000000;">L. albipes</div><div style="color:#000000;">L. calceatum</div><div style="color:#000000;">L. interruptum</div><div style="color:#000000;">L. lativentre</div><div style="color:#000000;">L. pauxillum</div></div></div>`)[0];
+                popup_7dcc6ede8881df5812f6daeb0006aed8.setContent(html_fcd12f51460e8fc1e2aab3b3bafacaa1);
+            
+        
+
+        circle_marker_fcac5247fb8beaf0ed6b0da0ff73364a.bindPopup(popup_7dcc6ede8881df5812f6daeb0006aed8)
+        ;
+
+        
+    
+    
+            var circle_marker_04b66c18f9aab4204d8487b42f31c6fd = L.circleMarker(
+                [45.1204253125, 5.8020015625],
+                {"bubblingMouseEvents": true, "color": "#2e86c1", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e86c1", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6332495807108, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_088067f5785a06822e5a645ba485944f = L.popup({
+  "maxWidth": 272,
+});
+
+        
+            
+                var html_d6a029025072e78d1b39e04380feedca = $(`<div id="html_d6a029025072e78d1b39e04380feedca" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Route de Brié</b> (Pelouse) : 11 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(11,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. mellifera</div><div style="color:#000000;">H. maculatus</div><div style="color:#c00000;font-weight:bold;">H. quadricinctus (VU)</div><div style="color:#000000;">H. scabiosae</div><div style="color:#000000;">L. interruptum</div><div style="color:#000000;">L. malachurum</div><div style="color:#000000;">L. pauxillum</div><div style="color:#000000;">L. subhirtum</div><div style="color:#000000;">L. tricinctum</div><div style="color:#000000;">S. monilicornis</div><div style="color:#000000;">S. reticulatus</div></div></div>`)[0];
+                popup_088067f5785a06822e5a645ba485944f.setContent(html_d6a029025072e78d1b39e04380feedca);
+            
+        
+
+        circle_marker_04b66c18f9aab4204d8487b42f31c6fd.bindPopup(popup_088067f5785a06822e5a645ba485944f)
+        ;
+
+        
+    
+    
+            var circle_marker_2b8bacf8a0f37e2bc2b64f43581ffb22 = L.circleMarker(
+                [45.135780472727276, 5.821000654545458],
+                {"bubblingMouseEvents": true, "color": "#2e86c1", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e86c1", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.165525060596437, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_f59de3e008924c9a969efc5745e75cb7 = L.popup({
+  "maxWidth": 524,
+});
+
+        
+            
+                var html_c1a2d352a718fffa82e83e9e8902ecbb = $(`<div id="html_c1a2d352a718fffa82e83e9e8902ecbb" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Uriage</b> (Pelouse) : 37 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(15,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. flavipes</div><div style="color:#000000;">A. manicatum</div><div style="color:#000000;">A. mellifera</div><div style="color:#000000;">A. minutula</div><div style="color:#000000;">A. plumipes</div><div style="color:#c00000;font-weight:bold;">A. rhenana (EN)</div><div style="color:#c00000;font-weight:bold;">A. thoracica (VU)</div><div style="color:#000000;">B. barbutellus</div><div style="color:#000000;">B. hypnorum</div><div style="color:#000000;">B. lapidarius</div><div style="color:#000000;">B. pascuorum</div><div style="color:#000000;">B. pratorum</div><div style="color:#000000;">B. terrestris</div><div style="color:#000000;">C. cyanea</div><div style="color:#000000;">E. nigrescens</div><div style="color:#000000;">H. maculatus</div><div style="color:#c00000;font-weight:bold;">H. quadricinctus (VU)</div><div style="color:#000000;">H. rubicundus</div><div style="color:#000000;">H. scabiosae</div><div style="color:#000000;">H. simplex</div><div style="color:#000000;">L. albipes</div><div style="color:#000000;">L. calceatum</div><div style="color:#000000;">L. interruptum</div><div style="color:#000000;">L. leucozonium</div><div style="color:#000000;">L. malachurum</div><div style="color:#000000;">L. marginatum</div><div style="color:#000000;">L. pallens</div><div style="color:#000000;">L. pauxillum</div><div style="color:#000000;">L. politum</div><div style="color:#000000;">L. villosulum</div><div style="color:#000000;">M. albifrons</div><div style="color:#000000;">N. fabriciana</div><div style="color:#000000;">N. flavoguttata</div><div style="color:#000000;">O. bicornis</div><div style="color:#000000;">O. cornuta</div><div style="color:#000000;">X. valga</div><div style="color:#000000;">X. violacea</div></div></div>`)[0];
+                popup_f59de3e008924c9a969efc5745e75cb7.setContent(html_c1a2d352a718fffa82e83e9e8902ecbb);
+            
+        
+
+        circle_marker_2b8bacf8a0f37e2bc2b64f43581ffb22.bindPopup(popup_f59de3e008924c9a969efc5745e75cb7)
+        ;
+
+        
+    
+    
+            var circle_marker_9df8b5f98bbb1d49b1d82ee37b36ebe9 = L.circleMarker(
+                [45.11429822222222, 5.810133999999998],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.198039027185569, "stroke": true, "weight": 3}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+        
+    
+        var popup_dba73b287ea3d41df90e4118470e2636 = L.popup({
+  "maxWidth": 316,
+});
+
+        
+            
+                var html_5fa0cd557b8dc4cecb08745aa5a041fa = $(`<div id="html_5fa0cd557b8dc4cecb08745aa5a041fa" style="width: 100.0%; height: 100.0%;"><div style="white-space:nowrap;"><b>Village</b> (Plaine) : 26 espèces</div><div style="display:grid;grid-auto-flow:column;grid-template-rows:repeat(15,auto);column-gap:18px;font:italic 12px Arial;white-space:nowrap;"><div style="color:#000000;">A. bicolor</div><div style="color:#000000;">A. flavipes</div><div style="color:#000000;">A. fulvago</div><div style="color:#000000;">A. haemorrhoa</div><div style="color:#000000;">A. nigroaenea</div><div style="color:#000000;">A. nitida</div><div style="color:#000000;">A. oblongatum</div><div style="color:#000000;">A. subopaca</div><div style="color:#c00000;font-weight:bold;">A. thoracica (VU)</div><div style="color:#000000;">C. cucurbitina</div><div style="color:#000000;">H. compressus</div><div style="color:#000000;">H. langobardicus</div><div style="color:#000000;">H. rubicundus</div><div style="color:#000000;">H. scabiosae</div><div style="color:#000000;">L. albipes</div><div style="color:#000000;">L. calceatum</div><div style="color:#c00000;font-weight:bold;">L. chrysurus (VU)</div><div style="color:#000000;">L. discus</div><div style="color:#000000;">L. lativentre</div><div style="color:#000000;">L. malachurum</div><div style="color:#000000;">L. pauxillum</div><div style="color:#c00000;font-weight:bold;">N. rufipes (VU)</div><div style="color:#000000;">O. cornuta</div><div style="color:#000000;">S. puncticeps</div><div style="color:#000000;">S. subaurata</div><div style="color:#c00000;font-weight:bold;">T. salicariae (VU)</div></div></div>`)[0];
+                popup_dba73b287ea3d41df90e4118470e2636.setContent(html_5fa0cd557b8dc4cecb08745aa5a041fa);
+            
+        
+
+        circle_marker_9df8b5f98bbb1d49b1d82ee37b36ebe9.bindPopup(popup_dba73b287ea3d41df90e4118470e2636)
+        ;
+
+        
+    
+    
+            var layer_control_75d1f5d88a5aacd014f46cab5a6e9cfb_layers = {
+                base_layers : {
+                    "Plan IGN" : tile_layer_aac248d0d2c0ec28f66fb0e5c5e855f2,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_75d1f5d88a5aacd014f46cab5a6e9cfb = L.control.layers(
+                layer_control_75d1f5d88a5aacd014f46cab5a6e9cfb_layers.base_layers,
+                layer_control_75d1f5d88a5aacd014f46cab5a6e9cfb_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_e958bc5e174d434db95613ee5de7b784);
+
+        
+</script>
+</html>

@@ -1,0 +1,21 @@
+---
+title: "Neuromorphic olfaction"
+description: "Insects as a source of inspiration for the design of ultra-low power systems"
+image: ../../images/galerie/eyecatcher/moth_navigation.png
+ordre: 1
+statut: actuel
+---
+
+As part of my postdoctoral project, I am working on neuromorphic olfaction. Insects do not compete with traditional deep learning architectures, such as Convolutional Neural Networks or Transformers that underlie Large Language Models (LLMs), in terms of computational precision. However, traditional deep learning architectures require massive amounts of data, large data centers and long training times. By contrast, insects can serve as a source of inspiration for the design of ultra-low power autonomous systems operating in non-stationary environments.
+
+1) Olfactory navigation is a complex task, as wind turbulence erase odor gradients. State-of-the-art strategies involve reactive cast-and-surge strategies, Bayesian inference and reinforcement learning. I proposed a bio-inspired strategy for olfactory navigation implemented under hardware constraints. The exact details of the project are still confidential until publication, more details to come soon!
+
+2) I investigated the potential of non-volatile memories for edge AI. Biological and electronic edge AI systems share some constraints, such as sensory and neural noise, on-chip learning or routing cost among others.  This work is in progress, and a preview can be found in a recently published [conference paper](https://doi.org/10.1109/sispad66650.2025.11186326).
+
+3) In collaboration with the INRAE Versailles ([Dr. Philippe Lucas](https://iees-paris.fr/annuaire/lucas-philippe/), Dr. Michel Renou), we are trying to understand the neural coding of olfactory signals by real insects. Olfactory sensors and olfactory biological systems are both subject to olfactory noise. Among other projects, I recorded the activity of olfactory receptor neurons in response to a mix of turbulent pheromone and plant volatile stimuli using the single-sensillum recording technique. You can find more details in our recently published [preprint](https://doi.org/10.64898/2026.03.24.713794). 
+
+<!--
+::: {layout-ncol=2}
+![Graphical abstract of the preprint](https://www.biorxiv.org/content/biorxiv/early/2026/03/27/2026.03.24.713794/F1.large.jpg) 
+:::
+-->

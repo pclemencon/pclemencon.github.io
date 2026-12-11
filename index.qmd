@@ -1,0 +1,25 @@
+---
+title: "**Paul** Clémençon"
+description: "Postdoctoral researcher in insect-inspired neuromorphic computing"
+---
+
+<!-- ===== PHOTO ===== -->
+::: {.profil}
+![](images/paulprofile.png){.nolightbox fig-alt="Paul C"}
+<br>
+:::
+
+My research interests span **neuroethology, computational Neuroscience, entomology, neuromorphic computing, sensory ecology and physiology**. \ 
+
+Since childhood, I have always been interested by the fascinating world of insects. For years, I have spent most of my free time immersing myself in nature, and this curiosity-driven approach fuels my research. How, with their tiny brains, can insects integrate and filter information in such a complex world to produce a behavioural output?  During my PhD, I worked on the predator-prey interactions between spiders and crickets. As prey, the cricket must not only accurately classify a predator's presence, but also detect it in time. I used a combination of search game theory, intracellular electrophysiology, behaviour, computational fluid dynamics, and neural network modelling. 
+
+I am interested in integrating biological understanding with cutting-edge engineering. Thus, although trained as a biologist, I stepped out of my comfort zone by pursuing a postdoc in an electronics lab. I am currently collaborating with engineers to develop insect-inspired neuromorphic circuits for olfactory navigation. 
+
+Discover my research [projets](projets.qmd) and some [popular science](outreach.qmd) projects on this website. Please feel free to contact me for more infroamtions/colabs!
+
+<!-- ===== RÉSEAUX ===== -->
+::: {.reseaux}
+[[]{.ai .ai-orcid}](https://orcid.org/0000-0001-6147-1461){title="ORCID" aria-label="ORCID"}
+[[]{.ai .ai-google-scholar}](https://scholar.google.com/citations?user=Ye5-eZ4AAAAJ&hl=fr&oi=ao){title="Google Scholar" aria-label="Google Scholar"}
+[[]{.bi .bi-envelope-fill}](mailto:paul.clemencon AT ens-lyon.fr){title="Courriel" aria-label="Courriel"}
+:::

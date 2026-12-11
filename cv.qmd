@@ -1,0 +1,141 @@
+---
+title: "Publications and CV"
+description: ""
+toc: true
+toc-title: "Outline"
+toc-depth: 2
+---
+
+## Publications ([Google Scholar](https://scholar.google.com/citations?user=Ye5-eZ4AAAAJ&hl=fr&oi=ao))
+::: {.publications}
+
+#### Preprints
+
+::: {.pub}
+![](./images/galerie/eyecatcher/odorscape.png){.nolightbox}
+
+::: {.pub-texte}
+- **Clémençon P.**, Barta T., Monsempès C., Renou M. and Casas J. Diversity of pheromone temporal coding disruptions by plant volatiles. *BioRxiv* (2026) \ [DOI](https://doi.org/10.64898/2026.03.24.713794){.pub-btn}
+[By recording the activity of olfactory receptor neurons in ipsilon dart moths, we showed that plant volatiles can alter the temporal coding of the pheromone signal in several ways.]{.desc}
+:::
+:::
+
+#### First author
+<!-- Publi 1 -->
+::: {.pub}
+![](./images/galerie/eyecatcher/crossbar.png){.nolightbox}
+
+::: {.pub-texte}
+- **Clémençon P.**, Hirtzlin T., Rummens F., Dalgaty T., Hardy E., Ezzadeen M., Minguet J., Billoint O., Grenouillet L., Hutin L., Querlioz D. and Vianello E.
+Resistive Memories: Multifaceted Impact on Neuromorphic Computing. *SISPAD* (2025). \ [DOI](https://doi.org/10.1109/sispad66650.2025.11186326){.pub-btn}
+[The intrinsic variability of resistive memories can be exploited for Bayesian compute-in-memory for uncertainty-aware inference, and hybrid synapses/3D integration drive scalable edge learning.]{.desc}
+:::
+:::
+<!-- Publi 2 -->
+::: {.pub}
+![](./images/galerie/eyecatcher/pursuit_chase_eyecatcher2.png){.nolightbox}
+
+::: {.pub-texte}
+- **Clémençon P.**, Steinmann T., Anton S., Lazzari C. and Casas J. Perception of aerodynamical looming stimuli. *Current Biology* (2025). \ [DOI](https://doi.org/10.1016/j.cub.2025.10.012){.pub-btn}
+[Cricket wind-sensitive neurons are sensitive to the predator size and velocity, and their responses are reminscent of visual looming-sensitive neurons.]{.desc}
+:::
+:::
+<!-- Publi 3 -->
+::: {.pub}
+![](./images/galerie/eyecatcher/hide_seek_eyecatcher2.png){.nolightbox}
+
+::: {.pub-texte}
+- **Clémençon P.**, Alpern S., Gal S. and Casas J. Counterintuitive prey strategies against predators with finite budgets: protection heterogeneity among sites matters more than their number. *Journal of The Royal Society Interface* (2023). \ [DOI](https://doi.org/10.1098/rsif.2023.0216){.pub-btn} 
+[Hiding in the best hiding spot is not always the best strategy to avoid being eaten by a predator.]{.desc}
+:::
+:::
+
+
+#### Coauthor
+<!-- Publi 1 -->
+::: {.pub}
+![](./images/galerie/eyecatcher/bogong.png){.nolightbox}
+
+::: {.pub-texte}
+- Brauburger K., Ribi W., Svensson E., **Clémençon P**, Goh S., Liénard M., Warrant E. and Heinze S. The visual system of a nocturnal long-distance migrant, the Australian Bogong moth. *Journal of Comparative Physiology A* (2026) \ [DOI](https://doi.org/10.1007/s00359-025-01786-x){.pub-btn}
+[The structure-fonction of the eyes and ocelli of a nocturnal migratory moth.]{.desc}
+:::
+:::
+<!-- Publi 2 -->
+::: {.pub}
+![](./images/galerie/eyecatcher/aerosol.png){.nolightbox}
+
+::: {.pub-texte}
+Jaffar-Bandjee M., Figon F., **Clémençon P**, Renard J., and Casas J. Aerosol Alteration of Behavioral Response to Pheromone in Bombyx Mori. *Journal of Chemical Ecology* (2023) \ [DOI](https://doi.org/10.1007/s10886-023-01431-4){.pub-btn}
+[How atmospheric aerosols alter behavioral responses to pheromones in male silkmoths.]{.desc}
+:::
+:::
+<!-- Publi 3 -->
+::: {.pub}
+![](./images/galerie/eyecatcher/owl_memory.png){.nolightbox}
+
+::: {.pub-texte}
+Moro F., Hardy E., Fain B., Dalgaty T., **Clémençon P**, De Prà A., Esmahotto E., Castellani N., Blard F., Gardien F., Mesquida T., Rummens F., Esseni D., Casas J., Indiveri G., Payvand M., and Vianello E. Neuromorphic Object Localization Using Resistive Memories and Ultrasonic Transducers. *Nature Communications* (2022) \ [DOI](https://doi.org/10.1038/s41467-022-31157-y){.pub-btn}
+[Implementing the barn owl's neural circuitry on hardware using acoustic sensors and memristor-based coincidence detectors for low-power object localisation.]{.desc}
+:::
+:::
+
+#### PhD thesis
+
+<!-- Publi -->
+::: {.pub}
+![](./images/galerie/eyecatcher/spiderchase.png){.nolightbox}
+
+::: {.pub-texte}
+**Clémençon, P.** (2024). Neuroethology of evasion in an insect : game theory, sensory physiology and bioinspired neural algorithms. *PhD thesis*, Insect Research Biology Institute. Supervisors: Prof. Jérôme Casas and Prof. Claudio Lazzari
+\ [DOI](https://doi.org/10.70675/f9de02e7z6f53z45b8zb52az3f4e065f0c8f){.pub-btn}
+\ [FR](http://theses.scd.univ-tours.fr/index.php?fichier=2024/134915_CLEMENCON_2024_archivage.pdf){.pub-btn}
+[Using a combination of electrophysiology, deep learning, behavior and game theory to better understand spider-cricket predator-prey interactions]{.desc}
+:::
+:::
+
+:::
+
+
+## Teaching
+::: {.education}
+*B.Sc. students* 
+
+- Ecology (Tutorial): 30h 
+- Ethology (Tutorial): 24h 
+- Biology of organisms (Practical): 36h 
+- Ecophysiology of organisms (Practical): 8h 
+- Diversity of animal kingdom (Practical & Tutorial): 4.5h 
+
+*M.Sc. students* 
+
+- Bioinspiration, biological bases and applications (Practical): 18h 
+:::
+
+## Other academic work
+::: {.otherwork}
+- Executive secretary for the [3rd International Workshop on Insect Bio-Inspired Technologies](https://insectbioinspirededimburg.wordpress.com/).
+:::
+
+## Awards 
+::: {.awards}
+- [Heiligenberg Postdoc Travel Award](https://neuroethology.org/heiligenberg-student-and-postdoc-travel-awards/) to go to the 16th International Congress of Neuroethology in Vancouver.
+- Best oral communication at the [35th Biotechnocentre](https://biotechnocentre.fr/wp-content/uploads/2024/07/Lettre80_2024_BC_MB_def.pdf) conference
+- Travel grant from Tours University Doctoral School to perform extracellular recordings of crickets and locusts visual neurons in response to visual looming stimuli in [Claire Rind](https://www.ncl.ac.uk/cbe/staff/profile/clairerind.html)'s lab (Newcastle-upon-Tyne, UK) 
+- Grant from the [Mathematics and Computer Science lab](https://www.ens-lyon.fr/indexation/structures-affiliees-lens-et-partenaires/maison-des-mathematiques-et-de-linformatique)
+:::
+
+
+## Outreach
+::: {.outreach}
+See [Here](outreach.qmd).
+
+- **Clémençon P.** S’orienter vers la bonne route : la navigation spatiale chez les insectes. *Planete-Vie* (2022). \ [link](https://planet-vie.ens.fr/thematiques/ecologie/ethologie/s-orienter-vers-la-bonne-route-la-navigation-spatiale-chez-les){.pub-btn}
+[The neural bases of insect navgiation.]{style="color: #A0A0A0; font-size: 0.8em; display: block; margin-top: 2px;"}
+- **Clémençon P.** Le guide évasion chez les insectes - Écologie de l'évasion. *Passion Entomologie* (2023). \ [link](https://passion-entomologie.fr/ecologie-evasion-proie-predateur-insectes/){.pub-btn}.
+[The diversity of strategies to avoid predators in insects.]{style="color: #A0A0A0; font-size: 0.8em; display: block; margin-top: 2px;"}
+- **Clémençon P.** Le guide évasion chez les insectes - Perception et motricité. *Passion Entomologie* (2023). \ [link](https://passion-entomologie.fr/perception-systeme-de-fuite-insectes/){.pub-btn}.
+[The neural bases underlying how insects evade predators.]{style="color: #A0A0A0; font-size: 0.8em; display: block; margin-top: 2px;"}
+:::
+
+This portfolio deliberately steps away from the traditional chronological CV format. If you want the full pictures, including dates, figures and credentials, feel free to get in touch to request my full CV.  

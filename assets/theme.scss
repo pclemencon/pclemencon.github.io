@@ -1,0 +1,229 @@
+// =====================================================================
+//  THÈME (mode jour) – inspiré d'al-folio, en plus léger.
+//  Pour changer la couleur du site, modifie seulement $accent.
+// =====================================================================
+
+/*-- scss:defaults --*/
+
+$accent: #b509ac !default;          // violet al-folio ; ex. #2a6f97 (bleu), #2e7d32 (vert)
+
+// Polices système : aucune police téléchargée depuis Google (rapide, aucune requête externe)
+$web-font-path: false;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !default;
+$headings-font-family: $font-family-sans-serif !default;
+$headings-font-weight: 400 !default;
+
+$body-bg: #ffffff !default;
+$body-color: #3a3a3a !default;
+$text-muted: #6c757d !default;
+$primary: $accent !default;
+$link-color: $accent !default;
+$link-decoration: none !default;
+
+$navbar-bg: $body-bg !default;
+$navbar-fg: $body-color !default;
+$navbar-hl: $accent !default;
+$footer-bg: $body-bg !default;
+$footer-fg: $text-muted !default;
+
+$card-border-color: transparent !default;
+
+/*-- scss:rules --*/
+
+// ---------- Grille de vidéos : 4 colonnes → 2 (tablette) → 1 (téléphone) ----------
+.videos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0; }
+.videos > div { min-width: 0; }
+.videos .quarto-video { margin: 0 0 0.4rem; }
+.videos p { font-size: 0.85rem; line-height: 1.35; text-align: center; color: $text-muted; margin: 0; }
+@media (max-width: 991.98px) { .videos { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 575.98px) { .videos { grid-template-columns: 1fr; } }
+
+
+body { font-weight: 300; line-height: 1.65; }
+strong, b { font-weight: 600; }
+a { text-decoration: none; }
+p a, li a, figcaption a { &:hover { text-decoration: underline; } }
+
+// ---------- Barre de navigation ----------
+.navbar {
+  border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+  box-shadow: none;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.navbar-title { font-weight: 300; font-size: 1.25rem; }
+.navbar .nav-link { font-weight: 400; }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: $accent !important; }
+
+// ---------- Titres de page ----------
+#title-block-header .title, h1.title {
+  font-weight: 300;
+  font-size: 2.6rem;
+  margin-bottom: 0.25rem;
+  strong { font-weight: 700; }
+}
+#title-block-header .description, .quarto-title .subtitle {
+  color: $text-muted;
+  font-size: 1.05rem;
+  margin-top: 0.25rem;
+}
+main h2 {
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin-top: 2.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+}
+
+// ---------- Page d'accueil ----------
+.profil {
+  float: right;
+  width: 32%;
+  max-width: 300px;
+  margin: 0.3rem 0 1.2rem 2rem;
+  text-align: center;
+  img {
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  }
+  p { font-size: 0.88rem; line-height: 1.4; color: $text-muted; margin: 0.6rem 0 0; }
+}
+@media (max-width: 767.98px) {
+  .profil { float: none; width: 65%; margin: 0 auto 1.5rem; }
+}
+
+.reseaux {
+  clear: both;
+  text-align: center;
+  padding-top: 2rem;
+  font-size: 1.9rem;
+  a {
+    color: $text-muted;
+    margin: 0 0.45rem;
+    transition: color 0.15s;
+    &:hover { color: $accent; text-decoration: none; }
+  }
+  p { margin: 0; }
+}
+
+.actualites {
+  table { width: 100%; font-size: 0.95rem; margin: 0; }
+  td { border: none !important; padding: 0.35rem 0.5rem 0.35rem 0; vertical-align: top; background: transparent !important; }
+  td:first-child { white-space: nowrap; color: $text-muted; width: 7.5rem; }
+  thead { display: none; }
+}
+
+// ---------- Page Projets (cartes) ----------
+.quarto-grid-item.card {
+  border: none;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+  transition: box-shadow 0.2s, transform 0.2s;
+  &:hover { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); transform: translateY(-2px); }
+  .card-img-top, .listing-item-img-placeholder {
+    object-fit: cover;          // recadrage automatique des images trop grandes
+    width: 100%;
+  }
+  .card-title { font-weight: 500; font-size: 1.25rem; color: $accent; }
+  .card-text { color: $text-muted; }
+}
+.quarto-grid-item .card-body { padding: 1rem 1.25rem 1.25rem; }
+
+// ---------- Publications ----------
+.publications ul { list-style: none; padding-left: 0; }
+.publications li { margin-bottom: 1.1rem; }
+.publications li p { margin-bottom: 0.15rem; }
+.pub-btn {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.05rem 0.55rem;
+  margin: 0.25rem 0.3rem 0 0;
+  border: 1px solid $accent;
+  border-radius: 4px;
+  color: $accent;
+  &:hover { background: $accent; color: #fff !important; text-decoration: none !important; }
+}
+
+// ---------- Galerie : carrousel ----------
+.carrousel {
+  margin: 1rem 0 2.5rem;
+  .carousel-inner { border-radius: 6px; }
+  .carousel-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;          // photo entière, jamais coupée
+    background: rgba(127, 127, 127, 0.12);
+    margin: 0;
+  }
+  .legende {
+    min-height: 2.6rem;
+    padding: 0.6rem 0.25rem 0;
+    text-align: center;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: $text-muted;
+  }
+  .carousel-control-prev, .carousel-control-next {
+    width: 9%;
+    bottom: 2.6rem;               // ne recouvre pas la légende
+  }
+  .carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.35);
+    border-radius: 50%;
+    background-size: 55%;
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+  .carousel-indicators {
+    bottom: 2.6rem;
+    margin-bottom: 0.5rem;
+    [data-bs-target] { width: 8px; height: 8px; border-radius: 50%; border: none; }
+  }
+}
+
+// ---------- Vidéos et images dans les pages ----------
+.quarto-video { margin: 1.5rem 0; }
+main img { max-width: 100%; height: auto; }
+figure figcaption { font-size: 0.9rem; color: $text-muted; text-align: center; }
+
+// ---------- Pied de page ----------
+.nav-footer {
+  border-top: 1px solid rgba(127, 127, 127, 0.2);
+  font-size: 0.85rem;
+  min-height: 3rem;
+}
+
+// ---------- Vignette 
+.pub {
+  display: grid;
+  grid-template-columns: minmax(80px, 1fr) 8fr;   // rapport 1 : 8, image jamais < 80 px
+  gap: 1.2rem;
+  align-items: start;
+  margin: 0 0 1.6rem;
+  > p:first-child { margin: 0; }
+  > div { min-width: 0; }
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover; // recadrage automatique
+    border-radius: 6px;
+  }
+  p { margin: 0 0 0.3rem; }
+  .desc {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: $text-muted;
+  }
+}
+@media (max-width: 575.98px) {
+  .pub { grid-template-columns: 72px 1fr; gap: 0.9rem; } //téléphone
+}

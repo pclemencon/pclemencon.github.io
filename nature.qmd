@@ -1,0 +1,24 @@
+---
+title: "Nature"
+description: "Look to nature for guidance; that is where our future lies. (L. de Vinci)"
+
+---
+
+My dedication to understanding insects extends beyond the lab, having spent most of my free time to immerse myself in nature since childhood. I am involved in various Communal Biodiversity Atlases.
+See below an interactive map I created for a Biodiversity Atlas.
+
+<iframe src="projets/carte_interactive.html" width="100%" height="500px" style="border:none;"></iframe>
+
+I am a contributor on inaturalist with >1000 research grade observations and >3000 identifications.
+Here is a selection of some of my pictures.
+
+::: {.carousel}
+![*Anthidium punctatum* - Isère - 06/2025](./images/galerie/nature/anthidium_punctatum.jpg)
+![*Sermylassa halensis* - Isère - 09/2026](./images/galerie/nature/sermylassa_coccinella.png)
+![*Cerura vinula* - Isère - 06/2026](./images/galerie/nature/cerura.png)
+![*Rosalia Alpina* - Isère - 07/2026](./images/galerie/nature/rosalia_alpina.png)
+![*Hippodamia variegeta* - Isère - 08/2026](./images/galerie/nature/hippodamia.png)
+![*Saturnia pavonia* - Isère - 04/2026](./images/galerie/nature/saturnia_pavonia.png)
+![*Valgus hemipterus* - Isère - 04/2026](./images/galerie/nature/valgus_hemipterus.png)
+:::
+

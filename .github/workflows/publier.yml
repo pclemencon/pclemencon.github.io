@@ -1,0 +1,43 @@
+# Publie automatiquement le site sur GitHub Pages à chaque "push" sur main.
+# Version de Quarto FIGÉE : une nouvelle version de Quarto ne peut pas casser
+# ton site par surprise. Pour mettre à jour, change "version" ci-dessous,
+# vérifie en local avec la même version, puis pousse.
+
+name: Publier le site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:          # bouton "Run workflow" dans l'onglet Actions
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+      - run: quarto render
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deployer:
+    needs: construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,76 @@
+---
+title: "Outreach"
+description: "Scientific illustrations to popularize science"
+toc: true
+toc-title: "Outline"
+toc-depth: 2
+---
+
+I enjoy drawing scientific figures for a broad audience. I have been involved in various popular science projects on insect science, microbiology and the potential of origami in science. The following resources are in French. 
+
+## 1. Insect science
+#### 1.A. Insect neuroethology
+- **Clémençon P.** S’orienter vers la bonne route : la navigation spatiale chez les insectes. *Planete-Vie* (2022). Colab with Dr. Antoine Wystrach and Dr. Valentin Gillet.
+\ [link](https://planet-vie.ens.fr/thematiques/ecologie/ethologie/s-orienter-vers-la-bonne-route-la-navigation-spatiale-chez-les){.pub-btn}
+- **Clémençon P.** Le guide évasion chez les insectes - Écologie de l'évasion. *Passion Entomologie* (2023). \ [link](https://passion-entomologie.fr/ecologie-evasion-proie-predateur-insectes/){.pub-btn} .
+- **Clémençon P.** Le guide évasion chez les insectes - Perception et motricité. *Passion Entomologie* (2023). \ [link](https://passion-entomologie.fr/perception-systeme-de-fuite-insectes/){.pub-btn}  
+I also presented these subjects in front of a general audience (the Grenoble entomological association [Rosalia](https://www.clubrosalia.com/agenda/reunions-de-l-association/reunion-mensuelle-2.html))
+
+::: {layout-ncol=3}
+![](https://planet-vie.ens.fr/sites/default/files/2022-10/Figure%204%20-%20Cerveau%20des%20insectes%20et%20navigation.png)
+
+![](https://passion-entomologie.fr/wp-content/uploads/2023/06/EvasionInsectes_Figure3.jpg)
+
+![](https://passion-entomologie.fr/wp-content/uploads/2023/06/EvasionInsectes_Figure9.png)
+:::
+
+
+#### 1.B Insect immunology
+In collaboration with Diane Letourneur, Clélia Giraudot and Nathanaël Marrié, and under the supervision of Nathalie Davoust-Nataf, Chloé Journo and Hervé Levesque, we have created [different resources](https://acces.ens-lyon.fr/acces/thematiques/immunite-et-vaccination/fete-de-la-science-2017/ressources-fds/flywars-1/flywars)
+(notably Draw My Life styled videos, in collaboration with French artist Florence Huyar) to explain the immune responses of Drosophila infected by parasitoid wasps (*Leptopilina boulardii*) and more broadly the [ecology and diversity of parasitoid wasps](https://acces.ens-lyon.fr/acces/thematiques/immunite-et-vaccination/fete-de-la-science-2017/ressources-fds/flywars-1/poster-scientifique-sur-les-guepes-parasitoides). 
+
+::: {.videos}
+::: {}
+{{< video https://www.youtube.com/watch?v=wTT_bZLIFG4 title="Légende 1" >}}Part 1
+:::
+::: {}
+{{< video https://www.youtube.com/watch?v=CdbPSPDIso4 title="Légende 2" >}}Part 2
+:::
+::: {}
+{{< video https://www.youtube.com/watch?v=RKVr0Q_AYx0 title="Légende 3" >}}Part 3
+:::
+::: {}
+{{< video https://www.youtube.com/watch?v=c7NIU5Td-io title="Légende 4" >}}Part 4
+:::
+:::
+
+## 2. Microbiology
+#### 2A. Microbiology blog
+
+I wrote severeal articles (in French) and illustrations popularizing microbiology including :
+- [Antibioresistance](https://www.effisciences.org/fr/blog/06a5e34f14858f536f3706dfd4947545). Co-written with Dr. Erwan Sallard, proofread by Dr. Guilhem Royer (Pasteur Institute)
+- [A magazine on HIV](https://www.magglance.com/Magazine/3cd90b8570cd414a475b667bbd676cbb/white). Colab with Vironotes.
+
+
+::: {layout-ncol=2}
+![](./images/galerie/popular-science/vih-structure.png)
+
+![](./images/galerie/popular-science/cycle-phage.png)
+
+:::
+
+
+#### 2B. Seminar on biohazards
+This project was led by Dr. Diane Letourneur. In collaboration with Juliette Mondy, Dr. Erwan Sallard and Dr. Diane Letourneur, we designed a [series of resources](https://ceres.ens.psl.eu/IMG/pdf/maquette_seminaire_biorisques_2024-2025-1.pdf) for a seminar on biohazards. This seminar consists of 6 training courses and 4 conferences. It aims to familiarizing participants with biological hazards (antibiotic resistance, emergence of infectious diseases, ...), associated societal issues, and scientific communication.
+
+
+::: {.origami}
+## 3. Origami
+For the « Fête de la Science » (Science Days), I designed several posters highlighting links between origami, architecture, spatial engineering, medicine and more. Since 2018, I have managed an [origami website](https://cluborilyon.wordpress.com/) explaining origami concepts and their mathematical bases and origami-inspired technologies. \
+ I have also created and run origami stands at the science Museum of Lyon (« Musée des Confluences »). \
+
+
+
+I also make use of the Python & photography skills acquired during my studies/internship to create artistic structures. I also teach origami to a broad audience, either in European origami conventions or more general events.\
+:::
+

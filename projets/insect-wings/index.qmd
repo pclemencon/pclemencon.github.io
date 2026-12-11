@@ -1,0 +1,20 @@
+---
+title: "Hymenoptera wing venation"
+description: ""
+image: ../../../images/galerie/eyecatcher/wasps.png
+ordre: 4
+statut: ancien
+---
+I analysed the wing venation pattern of various Hymenoptera species, using X-ray microtomography scans and the museum's collections, to better understand fossil insect wings.
+
+Molecular phylogenetic analyses of the hyper-diverse clade Hymenoptera have been proposed recently, clarifying their classification. An important challenge remains: the positions of the oldest putative stem-hymenopteran fossils are still not clear; a better knowledge of the wasps’ morphology is necessary. A crucial issue in this perspective is the wing venation, for which different patterns of homologies have been proposed. The classical tools (relative positions and convexity of veins) are hardly applicable for these insects. Here we used 3D X-ray micro tomography as an innovative method to study the organization of the veins at wing base of different wasps. We performed and reconstructed scans on a *Xyelidae*, an *Ichneumonidae*, and a *Pompilidae*. The results invalidate the nomenclature system proposed by Kukalovà-Peck and by Goulet & Huber, and support the existence of the Post-Cubital vein. Putative apomorphies have been proposed for Hymenoptera, and for a suborder Apocrita.
+
+This work was done during my Bachelor's thesis at the Natural History Museum in Paris (MNHN), where I was supervised by Prof. André Nel.
+
+::: {layout-ncol=3}
+![*Zatypota sp.*](../../images/galerie/insect-wings/ichenumon_paulc.jpg)
+
+![Scan 2](../../images/galerie/insect-wings/ichneumon_paulc_scan.png)
+
+![Cross-section of the microtomography volume (in AVIZO), showing wing veins](../../images/galerie/insect-wings/ichneumon_avizo_paul.png)
+:::

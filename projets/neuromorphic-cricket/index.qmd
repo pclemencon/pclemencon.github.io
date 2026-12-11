@@ -1,0 +1,8 @@
+---
+title: "A computational model for airflow perception"
+description: "Modelling airflow perception in crickets"
+image: ../../../images/galerie/eyecatcher/comput_model.png
+ordre: 1
+statut: ancien
+---
+(in progress) I proposed a computational model for the airflow perception in the cricket.

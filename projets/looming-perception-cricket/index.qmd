@@ -1,0 +1,32 @@
+---
+title: "Perception of danger stimuli in the cricket"
+description: "How crickets detect the aerodynamic signature of approaching spiders"
+image: ../../images/galerie/eyecatcher/chase2.png
+ordre: 1
+statut: ancien
+---
+
+This work is part of my doctoral thesis (Tours, France). Wolf spiders hunt wood crickets in the leaf litter. In turn, crickets can detect aerodynamic signatures of approaching spiders thanks to filiform hairs located on their cerci; this information is then encoded by a population of giant interneurons and eventually ascends to higher motor centers triggering an escape response.
+
+::: {.carousel autoplay="false"}
+![Terminal Abdominal Ganglion and response of a giant wind-sensitive interneuron to an aerodynamical looming stimulus](../../images/galerie/phd-cricket/mechanical_looming.png)
+
+![Chronophotography of a jumping wood cricket](../../images/galerie/phd-cricket/Chronophotography.jpg)
+:::
+
+While the visual perception of approaching objects has been well studied, the perception of aerodynamical cues is much less well understood. Therefore, I stimulated restrained crickets with various translating spheres mimicking approaching predators, while recording their behavioral activity and the activity of giant interneurons intracellularly. Our results suggest the existence of convergent computational principles of looming detection across different sensory modalities: vision and airflow sensing. More details [here](https://doi.org/10.1016/j.cub.2025.10.012).
+
+::: {layout-ncol=2}
+![Graphical abstract of the paper](../../images/galerie/phd-cricket/abstract_cb.jpg) 
+
+![3D-printed setup to test various directional winds](../../images/galerie/phd-cricket/wind_setup.png) 
+:::
+
+To increase the ecological relevance of these findings, I measured the escape response of unrestrained crickets in response to the linear actuator device or to real spiders. Domestic house crickets appear to have a lower escape performance than wild-caught wood crickets. 
+\
+
+## Associated publications
+- **Clémençon P.**, Steinmann T., Anton S., Lazzari C. and Casas J. Perception of aerodynamical looming stimuli. *Current Biology* (2025). \ [DOI](https://doi.org/10.1016/j.cub.2025.10.012){.pub-btn}
+
+
+

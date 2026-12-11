@@ -1,0 +1,19 @@
+// =====================================================================
+//  THÈME (mode nuit) – ne contient que les couleurs qui changent.
+// =====================================================================
+
+/*-- scss:defaults --*/
+
+$accent: #2698ba;                 // bleu al-folio en mode sombre
+$web-font-path: false;
+$body-bg: #1c1c1d;
+$body-color: #e3e3e3;
+$text-muted: #a3a3a3;
+$navbar-bg: #1c1c1d;
+$navbar-fg: #e3e3e3;
+$footer-bg: #1c1c1d;
+$card-bg: #262627;
+
+/*-- scss:rules --*/
+
+.quarto-grid-item.card { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.6); }

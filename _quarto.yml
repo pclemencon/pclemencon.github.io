@@ -1,0 +1,58 @@
+
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - robots.txt
+    - projets/carte_interactive.html #ne pas oublier ce fichier
+  render:
+    - "*.qmd"
+    - "projets/*/index.qmd"
+lang: en
+
+
+
+website:
+  title: ""
+  site-url: "https://pclemencon.github.io/"
+  description: "Paul C"
+  favicon: images/favicon.png
+  page-navigation: true
+  search: false               # activate
+
+  navbar:
+    left: []
+    right:
+      - text: "Home"
+        href: index.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Projets"
+        href: projets.qmd
+      - text: "Other"
+        menu:
+          - text: "Scientific outreach"
+            href: outreach.qmd
+          - text: "Nature pictures"
+            href: nature.qmd
+            
+  page-footer:
+    center: "© 2026 Paul C. - Made with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/theme.scss]
+      dark:  [darkly, assets/theme.scss, assets/theme-dark.scss]   # deactivate night mode
+    css: assets/academicons/css/academicons.min.css
+    toc: false
+    lightbox: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: false
+    code-copy: false
+    html-math-method: plain
+
+filters:
+  - assets/carousel.lua
+  - assets/indexation.lua
