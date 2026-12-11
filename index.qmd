@@ -15,7 +15,7 @@ Since childhood, I have always been interested by the fascinating world of insec
 
 I am interested in integrating biological understanding with cutting-edge engineering. Thus, although trained as a biologist, I stepped out of my comfort zone by pursuing a postdoc in an electronics lab. I am currently collaborating with engineers to develop insect-inspired neuromorphic circuits for olfactory navigation. 
 
-Discover my research [projets](projets.qmd) and some [popular science](outreach.qmd) projects on this website. Please feel free to contact me for more infroamtions/colabs!
+Discover my research [projets](projets.qmd) and some [popular science](outreach.qmd) projects on this website. Please feel free to contact me for more information or collabs!
 
 <!-- ===== RÉSEAUX ===== -->
 ::: {.reseaux}
