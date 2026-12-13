@@ -17,7 +17,7 @@ I am interested in integrating biological understanding with cutting-edge engine
 
 Discover my research [projets](projets.qmd) and some [popular science](outreach.qmd) projects on this website. Please feel free to contact me for more information or collabs!
 
-<!-- ===== RÉSEAUX ===== -->
+
 ::: {.reseaux}
 [[]{.ai .ai-orcid}](https://orcid.org/0000-0001-6147-1461){title="ORCID" aria-label="ORCID"}
 [[]{.ai .ai-google-scholar}](https://scholar.google.com/citations?user=Ye5-eZ4AAAAJ&hl=fr&oi=ao){title="Google Scholar" aria-label="Google Scholar"}
