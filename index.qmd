@@ -9,7 +9,7 @@ description: "Postdoctoral researcher in insect-inspired neuromorphic computing"
 <br>
 :::
 
-My research interests span **neuroethology, computational Neuroscience, entomology, neuromorphic computing, sensory ecology and physiology**. \ 
+My research interests span **neuroethology, computational neuroscience, entomology, neuromorphic computing, sensory ecology and physiology**. \ 
 
 Since childhood, I have always been interested by the fascinating world of insects. For years, I have spent most of my free time immersing myself in nature, and this curiosity-driven approach fuels my research. How, with their tiny brains, can insects integrate and filter information in such a complex world to produce a behavioural output? 
 
