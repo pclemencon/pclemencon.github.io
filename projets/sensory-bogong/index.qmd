@@ -13,5 +13,5 @@ I characterized the optical properties of the Bogong moth ocelli using the hangi
 This work was done in Lund Unviersity (Sweden), where I was supervised by Prof. Eric Warrant.
 
 ::: {layout-ncol=2}
-![Graphical abstract of the preprint](../../images/galerie/bogongmoth/setup.png) 
+![Hanging-drop setup](../../images/galerie/bogongmoth/setup.png) 
 :::

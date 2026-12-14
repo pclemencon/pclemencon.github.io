@@ -11,14 +11,14 @@ statut: ancien
 
 This century-old description of the interactions between a pompilid wasp and its prey reminds us that many predator–prey interactions consist of a repeated succession of hide-and-seek and pursuit–evasion sequences. Therefore, a comprehensive understanding of these interactions requires a model that incorporates both sequences. This description also once again highlights the relevance of game theory models with a deadline. Both protagonists influence each other's behaviour, and the prey can win the interaction by surviving long enough for the predator to give up.
 
+![Hide-and-seek and pursuit-evasion phases. (a) Useful terminology to describe predator-prey interactions as a function of the information held by both protagonists. (b) Hide-and-seek (upper row) and pursuit-evasion (lower row) between (b2) two vertebrates, (b3) in fiction.](../../images/galerie/phd-cricket/hide_seek.png){width=70% fig-align="center"}
+
 Predator-prey interactions can occur in structurally complex environments, for instance the leaf litter for wood crickets and wolf spiders. As part of my PhD project, I used game theory to investigate the best strategies for winning a hide-and-seek game and understand how the number and quality of hiding spots would influence the prey's and predator's decisions. This work was done in collaboration with Prof. Steve Alpern and Prof. Shmuel Gal. THis work was published in Journal of the Royal Society Interface (Clémençon et al. 2023, see [here](https://doi.org/10.1016/j.cub.2025.10.012)). \
 
 During my PhD, I also investigated the [neural bases of predator perception](projets/looming-perception-cricket/index.qmd) in crickets.
 \
 
 ![Wolf spider trying to catch a wood cricket. Slowed down ~3 times](https://passion-entomologie.fr/wp-content/uploads/2023/06/ezgif-5-4c2d4a4577.gif){width=40% fig-align="center"}
-
-
 
 ## Associated publications
 - **Clémençon P.**, Alpern S., Gal S. and Casas J. Counterintuitive prey strategies against predators with finite budgets: protection heterogeneity among sites matters more than their number. *Journal of The Royal Society Interface* (2023). 
