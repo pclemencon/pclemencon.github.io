@@ -2,6 +2,19 @@
 
 local compteur = 0
 
+-- Rapport largeur/hauteur d'une image locale (nil si illisible : image distante, format inconnu…)
+local function rapport_image(src)
+  if src:match("^%a+://") then return nil end
+  local base = src:sub(1, 1) == "/" and quarto.project.directory
+    or pandoc.path.directory(quarto.doc.input_file)
+  local f = io.open(pandoc.path.join({ base, src }), "rb")
+  if not f then return nil end
+  local contenu = f:read("a"); f:close()
+  local ok, taille = pcall(pandoc.image.size, contenu)
+  if not ok or not taille or taille.height == 0 then return nil end
+  return taille.width / taille.height
+end
+
 local function legende_html(inlines)
   if inlines == nil or #inlines == 0 then return "" end
   local html = pandoc.write(pandoc.Pandoc({ pandoc.Plain(inlines) }), "html")
@@ -44,9 +57,23 @@ local function Div(div)
   local ride = autoplay and ' data-bs-ride="carousel"' or ''
   local interval_attr = autoplay and (' data-bs-interval="' .. intervalle .. '"') or ' data-bs-interval="false"'
 
+  -- Format du cadre : ratio="5/1", ratio="1.5" ou ratio="auto" (= image la plus large du bloc)
+  local style = ''
+  local ratio = div.attributes["ratio"]
+  if ratio == "auto" then
+    local max = nil
+    for _, it in ipairs(items) do
+      local r = rapport_image(it.image.src)
+      if r and (max == nil or r > max) then max = r end
+    end
+    if max then style = string.format(' style="--ratio: %.4f"', max) end
+  elseif ratio and (ratio:match("^%d+%.?%d*$") or ratio:match("^%d+%.?%d*%s*/%s*%d+%.?%d*$")) then
+    style = ' style="--ratio: ' .. ratio .. '"'
+  end
+
   local sortie = {}
   table.insert(sortie, pandoc.RawBlock("html",
-    '<div id="' .. id .. '" class="carousel slide carrousel"' .. ride ..
+    '<div id="' .. id .. '" class="carousel slide carrousel"' .. ride .. style ..
     ' data-bs-pause="hover" data-bs-touch="true">'))
 
   -- points de navigation

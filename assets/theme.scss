@@ -156,7 +156,7 @@ main h2 {
   .carousel-item img {
     display: block;
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: var(--ratio, 3 / 2);   // format du cadre : option ratio="5/1" ou ratio="auto"
     object-fit: contain;          // photo entière, jamais coupée
     background: rgba(127, 127, 127, 0.12);
     margin: 0;
@@ -226,4 +226,32 @@ figure figcaption { font-size: 0.9rem; color: $text-muted; text-align: center; }
 }
 @media (max-width: 575.98px) {
   .pub { grid-template-columns: 72px 1fr; gap: 0.9rem; } //téléphone
+}
+
+// ---------- Mosaïque d'images (bloc ::: {.mosaique}) ----------
+.mosaique {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 1.5rem 0;
+  .rangee { display: flex; gap: 6px; }
+  .tuile {
+    flex: var(--r) 1 0;                            // largeur proportionnelle au format de l'image
+    aspect-ratio: var(--r);                        // même hauteur pour toute la rangée
+    overflow: hidden;
+    border-radius: 4px;
+    min-width: 0;
+  }
+  .tuile a, .tuile img { display: block; width: 100%; height: 100%; margin: 0; }
+  .tuile img { object-fit: cover; transition: transform 0.25s; }   // cover : absorbe les arrondis de quelques px
+  .tuile:hover img { transform: scale(1.03); }
+}
+@media (max-width: 575.98px) { .mosaique, .mosaique .rangee { gap: 3px; } }
+
+// ---------- Vidéo seule, réduite et centrée (bloc ::: {.video-centree}) ----------
+.video-centree {
+  max-width: 640px;                                // largeur par défaut ; modifiable bloc par bloc
+  margin: 1.5rem auto;
+  .quarto-video { margin: 0; }
+  p { text-align: center; font-size: 0.9rem; color: $text-muted; margin: 0.4rem 0 0; }
 }

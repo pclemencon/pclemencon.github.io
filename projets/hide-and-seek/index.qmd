@@ -16,6 +16,10 @@ Predator-prey interactions can occur in structurally complex environments, for i
 During my PhD, I also investigated the [neural bases of predator perception](projets/looming-perception-cricket/index.qmd) in crickets.
 \
 
+![Wolf spider trying to catch a wood cricket. Slowed down ~3 times](https://passion-entomologie.fr/wp-content/uploads/2023/06/ezgif-5-4c2d4a4577.gif){width=40% fig-align="center"}
+
+
+
 ## Associated publications
 - **Clémençon P.**, Alpern S., Gal S. and Casas J. Counterintuitive prey strategies against predators with finite budgets: protection heterogeneity among sites matters more than their number. *Journal of The Royal Society Interface* (2023). 
 \ [DOI](https://doi.org/10.1098/rsif.2023.0216){.pub-btn}

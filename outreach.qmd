@@ -51,7 +51,7 @@ I wrote severeal articles (in French) and illustrations popularizing microbiolog
 
 - [Antibioresistance](https://www.effisciences.org/fr/blog/06a5e34f14858f536f3706dfd4947545). Co-written with Dr. Erwan Sallard, proofread by Dr. Guilhem Royer (Pasteur Institute)
 - [A magazine on HIV](https://www.magglance.com/Magazine/3cd90b8570cd414a475b667bbd676cbb/white). Colab with Vironotes.
-- [The virobiota](pdfs/virobiote.pdf){.pub-btn}. Co-written with Dr. Diane Letourneur, proofread by Dr. Chloé Journo.
+- [The virobiota](pdfs/virobiote.pdf). Co-written with Dr. Diane Letourneur, proofread by Dr. Chloé Journo.
 
 ::: {layout-ncol=2}
 ![](./images/galerie/popular-science/vih-structure.png)
@@ -72,18 +72,18 @@ I have also created and run origami stands at the science Museum of Lyon (« Mus
 
 I also make use of the Python & photography skills acquired during my studies/internship to create artistic structures. I also teach origami to a broad audience, either in European origami conventions or more general events.\
 
-{{< video https://www.youtube.com/shorts/R1Eq4own390 title="Légende 1" >}}
 
+::: {.video-centree style="max-width: 420px"}
+{{< video https://www.youtube.com/shorts/R1Eq4own390 title="Using computer vision tools to improve a stop-motion video" >}}
+:::
 
 :::
 
 ::: {.Miscellanous}
 ## 4. Miscellanous
 
-I designed the logo for the T-shirt of the [2026 CapoCaccia Neuromorphic Intelligence Workshop](https://capocaccia.cc/)
+I designed the logo for the T-shirt of the [2026 CapoCaccia Neuromorphic Intelligence Workshop](https://capocaccia.cc/).
 
-::: {layout-ncol=1}
-![](./images/galerie/eyecatcher/Logo_Capocaccia.png)
-:::
+![](./images/galerie/eyecatcher/Logo_Capocaccia.png){width=50% fig-align="center"}
 
 :::

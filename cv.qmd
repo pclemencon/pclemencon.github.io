@@ -119,8 +119,8 @@ Moro F., Hardy E., Fain B., Dalgaty T., **Clémençon P**, De Prà A., Esmahotto
 
 ## Awards 
 ::: {.awards}
-- [Heiligenberg Postdoc Travel Award](https://neuroethology.org/heiligenberg-student-and-postdoc-travel-awards/) to go to the 16th International Congress of Neuroethology in Vancouver.
-- Best oral communication at the [35th Biotechnocentre](https://biotechnocentre.fr/wp-content/uploads/2024/07/Lettre80_2024_BC_MB_def.pdf) conference
+- [Heiligenberg Postdoc Travel Award](https://neuroethology.org/heiligenberg-student-and-postdoc-travel-awards/) to go to the 16^th^ International Congress of Neuroethology in Vancouver.
+- Best oral communication at the [35^th^ Biotechnocentre](https://biotechnocentre.fr/wp-content/uploads/2024/07/Lettre80_2024_BC_MB_def.pdf) conference
 - Travel grant from Tours University Doctoral School to perform extracellular recordings of crickets and locusts visual neurons in response to visual looming stimuli in [Claire Rind](https://www.ncl.ac.uk/cbe/staff/profile/clairerind.html)'s lab (Newcastle-upon-Tyne, UK) 
 - Grant from the [Mathematics and Computer Science lab](https://www.ens-lyon.fr/indexation/structures-affiliees-lens-et-partenaires/maison-des-mathematiques-et-de-linformatique)
 :::
